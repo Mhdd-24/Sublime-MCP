@@ -3,11 +3,12 @@
 ## Table of contents
 
 1. [What this project does](#what-this-project-does)
-2. [High-level architecture](#high-level-architecture)
-3. [Environment variables](#environment-variables)
-4. [Project folder structure](#project-folder-structure)
-5. [Publishing checklist](#publishing-checklist)
-6. [Troubleshooting](#troubleshooting)
+2. [Full Sublime workstation setup](#full-sublime-workstation-setup)
+3. [High-level architecture](#high-level-architecture)
+4. [Environment variables](#environment-variables)
+5. [Project folder structure](#project-folder-structure)
+6. [Publishing checklist](#publishing-checklist)
+7. [Troubleshooting](#troubleshooting)
 
 ---
 
@@ -26,6 +27,19 @@
 | `st_run` | Arbitrary `subl` arguments |
 
 Built with the same layout as `@mhdd_24/notepadpp-mcp`.
+
+---
+
+## Full Sublime workstation setup
+
+For **Package Control packages**, **user settings**, **Ctrl+Shift+M** Markdown preview, **markitdown-mcp**, and a **new-machine checklist**, see **[SETUP-MIGRATION-GUIDE.md](./SETUP-MIGRATION-GUIDE.md)**.
+
+| Resource | Location |
+|----------|----------|
+| Migration guide | `docs/SETUP-MIGRATION-GUIDE.md` |
+| User settings templates | `examples/user-settings/` |
+| Cursor `mcp.json` snippet | `examples/cursor-mcp.snippet.json` |
+| Markdown convert + preview styles | [@mhdd_24/markitdown-mcp](https://github.com/Mhdd-24/MarkItDown-MCP) |
 
 ---
 
@@ -74,15 +88,12 @@ Never commit secrets or machine-specific paths in git — use MCP `env` or a loc
 ```
 Sublime-MCP/
 ├── src/
-│   ├── index.ts
-│   ├── env.ts
-│   ├── config/sublime.config.ts
-│   ├── services/
-│   │   ├── sublimeService.ts
-│   │   └── sessionService.ts
-│   ├── tools/
-│   └── utils/
-├── docs/WIKI.md
+├── docs/
+│   ├── WIKI.md
+│   └── SETUP-MIGRATION-GUIDE.md
+├── examples/
+│   ├── user-settings/
+│   └── cursor-mcp.snippet.json
 ├── package.json
 └── README.md
 ```
@@ -96,7 +107,7 @@ Sublime-MCP/
 3. `npm publish --access public`
 4. Users restart MCP — `npx` picks up the new version
 
-Current package version: **1.0.0**.
+Current package version: see `package.json` (keep in sync with `ST.SERVER.VERSION` in `src/config/sublime.config.ts`).
 
 ---
 
@@ -108,6 +119,8 @@ Current package version: **1.0.0**.
 | Empty session list | Open/save files in Sublime, then retry |
 | Session file missing | Launch Sublime once so auto-save creates the file |
 | `pgrep` fails on Linux | Ensure `procps` is installed |
+| **Ctrl+Shift+M** broken | See [SETUP-MIGRATION-GUIDE.md §5](./SETUP-MIGRATION-GUIDE.md#5-keyboard-shortcuts) — install MarkdownPreview + keymap |
+| Unstyled preview | [@mhdd_24/markitdown-mcp](https://github.com/Mhdd-24/MarkItDown-MCP) `md_install_styles` |
 
 ---
 

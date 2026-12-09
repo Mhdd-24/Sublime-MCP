@@ -1,0 +1,14 @@
+[
+	{
+		"args": {
+			"target": "browser",
+			"parser": "markdown"
+		},
+		"command": "markdown_preview",
+		"keys": ["ctrl+shift+m"]
+	},
+	{
+		"command": "markdown_live_preview",
+		"keys": ["alt+m"]
+	}
+]

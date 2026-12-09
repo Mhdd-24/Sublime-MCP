@@ -1,7 +1,7 @@
 export const ST = {
   SERVER: {
     NAME: '@mhdd_24/sublime-mcp',
-    VERSION: '1.0.0',
+    VERSION: '1.0.1',
     STARTUP_MESSAGE: 'Sublime Text MCP Server Started',
     FATAL_PREFIX: 'Fatal error:',
   },

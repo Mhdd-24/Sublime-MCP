@@ -10,7 +10,8 @@
   "files": [
     "dist",
     "README.md",
-    "docs/WIKI.md"
+    "docs",
+    "examples"
   ],
   "publishConfig": {
     "access": "public"

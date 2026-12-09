@@ -6,6 +6,10 @@ Same architecture as [@mhdd_24/notepadpp-mcp](https://github.com/Mhdd-24/NotePad
 
 **Full documentation:** [docs/WIKI.md](./docs/WIKI.md)
 
+**New machine / full RTS setup (packages, shortcuts, Markdown, Cursor MCP):** [docs/SETUP-MIGRATION-GUIDE.md](./docs/SETUP-MIGRATION-GUIDE.md)
+
+**Sublime user settings templates:** [examples/user-settings/](./examples/user-settings/)
+
 ---
 
 ## How it works (30 seconds)
@@ -97,6 +101,12 @@ Restart Cursor after saving.
 | `SUBLIME_SESSION_STORAGE_DIR` | No | `{dataDir}/sublime-mcp-sessions` | Named snapshots |
 
 **Aliases:** `sublimeExe`, `sublimeWorkdir`, etc. (see WIKI).
+
+---
+
+## Markdown preview (not part of this npm package)
+
+Install Sublime packages **MarkdownPreview** and **MarkdownLivePreview**, then use **Ctrl+Shift+M** (browser preview) and **Alt+M** (live preview). Pair with [@mhdd_24/markitdown-mcp](https://github.com/Mhdd-24/MarkItDown-MCP) for Wiki-ready `.md` and preview CSS/JS (`md_install_styles`). See [SETUP-MIGRATION-GUIDE.md](./docs/SETUP-MIGRATION-GUIDE.md).
 
 ---
 

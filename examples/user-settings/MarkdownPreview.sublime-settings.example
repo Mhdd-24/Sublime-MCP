@@ -1,0 +1,41 @@
+{
+	"enable_autoreload": true,
+	"parser": "github",
+	"css": {
+		"markdown": [
+			"<SUBLIME_WORKDIR>/Organized-Reference/styles/rts-markdown-common.css"
+		],
+		"github": [
+			"<SUBLIME_WORKDIR>/Organized-Reference/styles/rts-markdown-common.css"
+		],
+		"gitlab": [
+			"<SUBLIME_WORKDIR>/Organized-Reference/styles/rts-markdown-common.css"
+		]
+	},
+	"js": [
+		"<SUBLIME_WORKDIR>/Organized-Reference/styles/rts-markdown-copy.js"
+	],
+	"allow_css_overrides": true,
+	"markdown_extensions": [
+		"markdown.extensions.tables",
+		"markdown.extensions.fenced_code",
+		"markdown.extensions.attr_list",
+		"markdown.extensions.def_list",
+		"markdown.extensions.abbr",
+		"markdown.extensions.sane_lists",
+		"markdown.extensions.smarty",
+		"markdown.extensions.admonition",
+		{
+			"markdown.extensions.codehilite": {
+				"guess_lang": false,
+				"noclasses": false,
+				"pygments_style": "default"
+			}
+		},
+		{
+			"markdown.extensions.toc": {
+				"permalink": false
+			}
+		}
+	]
+}

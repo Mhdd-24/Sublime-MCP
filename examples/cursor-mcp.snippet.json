@@ -1,0 +1,20 @@
+{
+  "_comment": "Merge into ~/.cursor/mcp.json mcpServers. Adjust paths; do not commit secrets.",
+  "sublime": {
+    "command": "npx",
+    "args": ["-y", "@mhdd_24/sublime-mcp"],
+    "env": {
+      "SUBLIME_EXE": "C:/Program Files/Sublime Text/subl.exe",
+      "SUBLIME_WORKDIR": "D:/Sublime - Related RTS"
+    }
+  },
+  "markitdown": {
+    "command": "npx",
+    "args": ["-y", "@mhdd_24/markitdown-mcp"],
+    "env": {
+      "MARKITDOWN_WORKDIR": "D:/Sublime - Related RTS/Organized-Reference",
+      "MARKITDOWN_OUTDIR": "D:/Sublime - Related RTS/Organized-Reference",
+      "SUBLIME_EXE": "C:/Program Files/Sublime Text/subl.exe"
+    }
+  }
+}
