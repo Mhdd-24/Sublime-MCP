@@ -99,7 +99,7 @@ Copy these from the old PC to the same paths on the new PC, **or** start from re
     "keys": ["ctrl+shift+m"]
   },
   {
-    "command": "markdown_live_preview",
+    "command": "open_markdown_preview",
     "keys": ["alt+m"]
   }
 ]
@@ -137,7 +137,7 @@ Points preview at **RTS Wiki-aligned** CSS + **Copy** toolbar JS (see `examples/
 | Shortcut | Command | Package | What it does |
 |----------|---------|---------|----------------|
 | **Ctrl+Shift+M** | `markdown_preview` | **MarkdownPreview** | Opens **browser** preview of the current `.md` buffer. Uses `MarkdownPreview.sublime-settings` (GitHub parser, RTS CSS, Copy toolbar JS). Keymap passes `target: browser` and `parser: markdown`; settings also set `parser: github` — preview uses MarkdownPreview’s configured parser/CSS. |
-| **Alt+M** | `markdown_live_preview` | **MarkdownLivePreview** | In-editor live preview pane (no browser). |
+| **Alt+M** | `open_markdown_preview` | **MarkdownLivePreview** | In-editor live preview pane (no browser). |
 
 ### Markdown preview workflow (RTS / ADO Wiki)
 
